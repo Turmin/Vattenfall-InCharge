@@ -113,7 +113,7 @@ final class CronScheduleService
         return $this->executeJob($job);
     }
 
-    public function runDueJobs(DateTimeImmutable $now = null): array
+    public function runDueJobs(?DateTimeImmutable $now = null): array
     {
         $now = $now ?: new DateTimeImmutable('now');
         $results = [];
@@ -153,7 +153,7 @@ final class CronScheduleService
         ');
     }
 
-    private function executeJob(array $job, DateTimeImmutable $now = null): array
+    private function executeJob(array $job, ?DateTimeImmutable $now = null): array
     {
         $now = $now ?: new DateTimeImmutable('now');
         $messages = [];

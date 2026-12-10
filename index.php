@@ -479,7 +479,7 @@ $chargepoints = $data['chargepoints'] ?? [];
     <?php endif; ?>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.6.3/dist/chart.umd.min.js" integrity="sha384-15+MaZPOQzB6LgzespevqKOM2SRE6r5627BhWsFOtm0OQQS0adbw35Gsmt3mxPVE" crossorigin="anonymous"></script>
 <script src="js/availability-chart.js"></script>
 <script>
 document.querySelectorAll('[data-availability-chart]').forEach(function (canvas) {

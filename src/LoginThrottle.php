@@ -22,7 +22,7 @@ final class LoginThrottle
     /**
      * Seconds until a new attempt is allowed for this IP address, 0 when allowed.
      */
-    public function secondsUntilAllowed(string $ip, int $now = null): int
+    public function secondsUntilAllowed(string $ip, ?int $now = null): int
     {
         $now = $now ?? time();
         $failures = $this->recentFailures($this->read(), $now);
@@ -50,7 +50,7 @@ final class LoginThrottle
         return max(0, $wait);
     }
 
-    public function recordFailure(string $ip, int $now = null)
+    public function recordFailure(string $ip, ?int $now = null)
     {
         $now = $now ?? time();
         $failures = $this->recentFailures($this->read(), $now);

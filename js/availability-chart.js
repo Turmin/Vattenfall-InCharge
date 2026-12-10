@@ -231,8 +231,10 @@
                         max: maxHours,
                         offset: false,
                         grid: {
-                            color: 'rgba(102, 112, 133, 0.14)',
-                            drawBorder: false
+                            color: 'rgba(102, 112, 133, 0.14)'
+                        },
+                        border: {
+                            display: false
                         },
                         ticks: {
                             stepSize: tickStep(maxHours),
@@ -248,8 +250,10 @@
                     y: {
                         display: false,
                         grid: {
-                            display: false,
-                            drawBorder: false
+                            display: false
+                        },
+                        border: {
+                            display: false
                         }
                     }
                 }
